@@ -1,0 +1,21 @@
+{
+	"appId": "com.developkreativity.smartvisionpos",
+	"appName": "SmartVision POS",
+	"webDir": "dist",
+	"android": {
+		"path": "../"
+	},
+	"server": {
+		"androidScheme": "https"
+	},
+	"plugins": {
+		"Camera": {
+			"permissions": {
+				"camera": "This app uses the camera to scan barcodes and capture product images.",
+				"photos": "This app needs access to photos to save product images."
+			}
+		},
+		"Preferences": {},
+		"App": {}
+	}
+}

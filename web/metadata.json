@@ -1,0 +1,7 @@
+{
+  "name": "SmartVision POS",
+  "description": "AI-Driven Inventory Management and Point of Sale System utilizing Computer Vision for stock counting and GenAI for catalog management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
